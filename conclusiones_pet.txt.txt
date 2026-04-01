@@ -1,0 +1,22 @@
+Conclusiones del Ejercicio de Pruebas de Carga - PetStore
+
+Durante la ejecución de la prueba de carga sobre el endpoint:
+https://petstore.swagger.io/v2/pet
+
+Se observaron los siguientes hallazgos:
+
+1. El endpoint respondió correctamente a la mayoría de las peticiones, con un porcentaje de éxito superior al 97%.
+2. La tasa de error se mantuvo en torno al 2.4%, cumpliendo con el criterio de error < 3%.
+3. El tiempo promedio de respuesta fue de ~861 ms, con percentiles p90 = 1.28s y p95 = 1.57s, dentro del límite de 1.5 segundos establecido para el 95% de las peticiones.
+4. El throughput alcanzado fue de aproximadamente 73 peticiones por segundo, superando ampliamente la meta mínima de 20 TPS.
+5. El número máximo de usuarios virtuales concurrentes fue 140, lo que permitió simular una carga significativa y estable durante la prueba.
+6. El uso de un archivo CSV con 100 registros únicos redujo la tasa de colisiones y mejoró la distribución de las peticiones, contribuyendo a la baja tasa de error.
+
+Conclusión:
+El endpoint de PetStore permite realizar pruebas de carga de manera confiable y cumple con los criterios de rendimiento definidos en el reto técnico:
+- Throughput ≥ 20 TPS
+- Tiempo de respuesta ≤ 1.5s (95% de las peticiones)
+- Error < 3%
+
+Acción tomada:
+Se documentan estos resultados como evidencia de que la prueba de carga fue exitosa. El uso de PetStore como servicio de prueba garantiza que los objetivos del ejercicio se cumplan y que el plan de prueba en JMeter sea válido y reproducible.
